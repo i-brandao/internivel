@@ -1,11 +1,9 @@
 :root {
-  /* Cobra coral: anéis vermelho, preto e amarelo-marfim */
   --coral: #d4202c;
   --coral-d: #9e1520;
   --noir: #0f0d0d;
   --amarelo: #f2c230;
   --marfim: #f7efcf;
-  /* Corda coral: gradiente em anéis vermelho > preto > amarelo > preto > vermelho */
   --corda: linear-gradient(
     90deg,
     #d4202c 0%,
@@ -510,7 +508,6 @@ dialog::backdrop {
   }
 }
 
-/* MVP: status vindos do banco (EVENTO e INSCRICAO) */
 .st-Planejado,
 .st-Pendente {
   color: #a8740a;

@@ -252,7 +252,6 @@ const api = {
   },
 };
 
-/* ---------- utilidades ---------- */
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) =>
   String(s ?? "").replace(
@@ -309,7 +308,6 @@ const precisaLogin = () =>
 const btns = (ok, txt) =>
   `<div class="full"><button class="btn">${ok}</button> <button type="button" class="btn sec2" data-act="cancelar">${txt || "Cancelar"}</button></div>`;
 
-/* ---------- navegação ---------- */
 function renderNav() {
   const rota = location.hash.split("/")[1] || "";
   const itens = [
@@ -356,7 +354,6 @@ function router() {
 }
 addEventListener("hashchange", router);
 
-/* ---------- telas ---------- */
 const cardEvento = (
   e,
 ) => `<article class="card"><span class="meta">${tag(e.status)} · ${fmtData(e.data_inicio)}</span><h3>${esc(e.nome)}</h3><p>${esc(e.descricao)}</p><p class="meta">${esc(e.local)}</p>
@@ -450,7 +447,6 @@ function viewEntrar() {
     <div class="form" id="extras">${extras("atleta")}</div><button class="btn">Criar conta</button></form></div></div>`;
 }
 
-/* ---------- ações ---------- */
 document.addEventListener("click", async (e) => {
   const el = e.target.closest("[data-act]");
   if (!el) return;
